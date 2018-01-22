@@ -1,6 +1,3 @@
-TandT 
-
-12
 
 https://mlab.com/databases/bitcoin
 
