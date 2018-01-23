@@ -1,8 +1,15 @@
+## Проект складається з таких частин :
+* ### [WebAPI](https://github.com/ThinkAndTravel/HackathonTest/tree/master/BitCoin/BitCoin/BitCoin)
+Яке збирає інформацію кожну хвилину про курс USD/BTC з таких обмінників 
 
-https://mlab.com/databases/bitcoin
+[Bitstamp](https://www.bitstamp.net) 
 
-https://www.bitstamp.net/api/ticker/
+[Bitfinex](https://www.bitfinex.com/)
 
-https://yobit.net/api/3/ticker/btc_usd
+[Kraken](https://www.kraken.com)
 
-http://api.coindesk.com/v1/bpi/currentprice.json
+Яким чином проводиться збір інформації можна проглянути в [GetRate.cs](https://github.com/ThinkAndTravel/HackathonTest/blob/master/BitCoin/CurrenciesRate/GetRate.cs)
+WebAPI опубліковано на [Azure](http://bitcoinweb20180123125040.azurewebsites.net)
+* ### БД (MongoDB)
+Де зберігаються дані зібрані WebAPI. Ми використовуємо [mLab](https://mlab.com)
+* ### Мобільний додаток (Xamarin)
